@@ -1,0 +1,12 @@
+hps-courses.vjbe.net {
+	header X-Robots-Tag "noindex, nofollow"
+	root * /var/www/vjbe.net/html/hps-courses
+	encode gzip
+
+	# Parser code, raw harvests and this snippet stay private
+	@private path /lib/* /data/* /*.caddy
+	respond @private 404
+
+	php_fastcgi unix//run/php/php8.5-fpm.sock
+	file_server
+}

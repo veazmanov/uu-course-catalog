@@ -1,0 +1,266 @@
+UU COURSES RUNNING IN PERIOD 4, 2026/27  (Apr–Jul 2027)
+Harvested from cursusplanner.uu.nl on 2 Nov 2026, same 62 exam programmes as the P3 file.
+Course page for any code:  https://cursusplanner.uu.nl/course/<CODE>
+
+Columns:  CODE | LEVEL | EC | TIMESLOT | TITLE
+  LEVEL     1/2/3 = bachelor year level · M = master · H3 = honours
+  TIMESLOT  A/B/C/D (AD = both) · "-" = none listed
+Semester-long (P3+P4) and year-long courses are NOT repeated here — see the P3 file
+(e.g. WISL810 History and Philosophy of Mathematics, WISL607 Calculus of Variations,
+HPS tutorials, research seminar). UCU Spring is also in the P3 file.
+
+
+══════════════════════════════════════════════════════════════════════════════
+ SHORTLIST — for a thesis on the mathematical content of Huygens's treatises
+══════════════════════════════════════════════════════════════════════════════
+
+★ Core
+GKRMV23001 | M  | 5   | BC | Latin: Medieval Universal Language  (RMA AMRS — the Latin course P3 lacked)
+TL3V25002  | 3  | 7,5 | BC | Latin: Medieval Universal Language  (bachelor version)
+FI-MHPSPST | M  | 7,5 | B  | Philosophy of space and time  (Huygens on relative motion & collision)
+BETA-B2EMK | 2  | 7,5 | C  | Early modern knowledges and the intercultural encounter
+NS-114B    | 1  | 7,5 | D  | Sterrenkunde en optica  (Huygens's own two fields)
+
+★ Mathematics & physics background
+WISB212    | 2  | 7,5 | A  | Analyse in meer variabelen
+NS-251B    | 2  | 7,5 | C  | Electrodynamica  (wave theory of light, Huygens's principle)
+WISB321    | 3  | 7,5 | C  | Elementaire getaltheorie
+
+★ Sources, texts, Greek inheritance
+FI2V19008  | 2  | 7,5 | A  | Antieke wijsbegeerte: een inleiding
+GE3V19003  | 3  | 7,5 | C  | Middeleeuwse boeken en documenten: ontcijferen, analyseren en interpreteren
+FR2V23002  | 2  | 7,5 | -  | Livres, littératures et sociétés prémodernes
+GKRMV26006 | M  | 5   | C  | Sources in Context: Culture and Communication
+GKRMV25001/25002 | M | 5 | - | Reading and Interpreting Sources I / II
+GKRMV25003/25004 | M | 5 | - | Language Elective I / II
+
+· Side-lines
+FI-MHPSMCE | M  | 7,5 | AD | History and Philosophy of the Earth and Climate Sciences  (HPS course)
+GE3V25004  | 3  | 7,5 | AD | Getuigen en monumenten van religieus conflict, 1400-1800
+TC3V14001  | 3  | 7,5 | C  | Theorie en praktijk van geesteswetenschappen
+DU2V13003  | 2  | 7,5 | -  | Literatur vor 1800
+
+Clashes inside the shortlist:
+  slot B  — FI-MHPSPST · GKRMV23001 · TL3V25002     ← Latin clashes with Space and Time
+  slot C  — BETA-B2EMK · GKRMV23001 · TL3V25002 · NS-251B · WISB321 · GE3V19003 · GKRMV26006
+  slot A  — WISB212 · FI2V19008
+  slot D  — NS-114B
+  Two clean combinations:
+    Latin route:   GKRMV23001 (BC) + NS-114B (D) + FI2V19008 or WISB212 (A)
+    HPS route:     FI-MHPSPST (B) + BETA-B2EMK (C) + NS-114B (D) + FI2V19008 (A)
+  (plus any S2 Mastermath course, e.g. WISL810, which runs on its own day)
+
+
+══════════════════════════════════════════════════════════════════════════════
+ FULL LIST
+══════════════════════════════════════════════════════════════════════════════
+
+── HISTORY AND PHILOSOPHY OF SCIENCE / SCIENCE EDUCATION & COMMUNICATION ────
+FI-MHPSMCE | M  | 7,5 | AD | History and Philosophy of the Earth and Climate Sciences
+FI-MHPSPST | M  | 7,5 | B  | Philosophy of space and time
+FI-MSECSIS | M  | 5   | C  | Science in Society
+FI-MSECPSI | M  | 5   | C  | Professional Skills and Identity
+FI-MSECPSS | M  | 2,5 | C  | Professional Skills and Identity SmallSSIBL
+FI-MSECRP  | M  | 5   | A  | Research Proposal
+BETA-B2EMK | 2  | 7,5 | C  | Early modern knowledges and the intercultural encounter
+B-B3GESB05 | 3  | 7,5 | BC | Geschiedenis en wijsbegeerte van de Biologie
+B-B1ECEX20 | 1  | 7,5 | BC | Ecologie, experiment & wetenschapsfilosofie
+
+── MATHEMATICS — BACHELOR ───────────────────────────────────────────────────
+WISB124    | 1  | 7,5 | C  | Inleiding Groepen en Ringen
+WISB161    | 1  | 7,5 | B  | Kansrekening
+WISB212    | 2  | 7,5 | A  | Analyse in meer variabelen
+WISB263    | 2  | 7,5 | D  | Statistiek
+WISB272    | 2  | 7,5 | B  | Wiskundige Speltheorie
+WISB321    | 3  | 7,5 | C  | Elementaire getaltheorie
+WISB326    | 3  | 7,5 | B  | Inleiding Algebraïsche variëteiten
+WISB356    | 3  | 7,5 | C  | Inleiding scientific computing
+WISB383    | 3  | 7,5 | A  | Grafentheorie en combinatoriek
+BETA-B1WD  | 1  | 7,5 | B  | Wiskunde voor dichters, denkers, doeners
+(Master maths in P4 = the semester-2 Mastermath courses listed in the P3 file)
+
+── PHYSICS ──────────────────────────────────────────────────────────────────
+NS-114B    | 1  | 7,5 | D  | Sterrenkunde en optica
+NS-158B    | 1  | 7,5 | B  | Quantum nano wereld
+NS-205B    | 2  | 7,5 | AD | Experimental research project
+NS-251B    | 2  | 7,5 | C  | Electrodynamica
+NS-264B    | 2  | 7,5 | B  | Klimaatdynamica
+NS-378B    | 3  | 7,5 | A  | Kosmologie
+NS-380B    | 3  | 7,5 | C  | Gecondenseerde kwantum materie
+NS-EX433M  | M  | 3,75| A  | Advanced Methods in Biophysics
+NS-TP461M  | M  | 3,75| CD | Field theory in condensed matter 2
+NS-TP535M  | M  | 3,75| AB | Field theory in particle physics 2
+NS-TP466M  | M  | 3,75| B  | Non-Equilibrium Physics 2
+NS-TP465M  | M  | 3,75| D  | Stochastic Processes in Biophysics
+NS-MO448M  | M  | 7,5 | B  | Earth system modeling
+NS-MO436M  | M  | 7,5 | D  | Tipping Phenomena in the Climate-Society System
+
+── COMPUTING, AI, LIFE SCIENCES, OTHER SCIENCE ──────────────────────────────
+INFODS     | 2  | 7,5 | D  | Datastructuren
+INFOGR     | 2  | 7,5 | B  | Graphics
+INFODDM    | 3  | 7,5 | B  | Driedimensionaal modelleren
+INFOB3DAR  | 3  | 7,5 | D  | Data-analyse en retrieval
+INFOB3RDS  | 3  | 7,5 | C  | Responsible data science
+INFOB3STV  | 3  | 7,5 | C  | Software testing en verificatie
+KI2V20001  | 2  | 7,5 | ACD| Machine Learning I
+KI3V20001  | 3  | 7,5 | B  | Kennis en redeneren
+INFOMSSE   | M  | 7,5 | B  | Cybersecurity
+INFOMNLP   | M  | 7,5 | D  | Natural language processing
+INFOMNWSC  | M  | 7,5 | C  | Network science
+INFOMOV    | M  | 7,5 | B  | Optimization and vectorization
+INFOMOFS   | M  | 7,5 | B  | Optimization for sustainability
+BETA-B3CS  | 3  | 7,5 | -  | Complex Systems Project
+MBLS-106   | 1  | 7,5 | BC | Biological Physics
+MBLS-107   | 1  | 7,5 | AD | Functional Biology
+MBLS-208   | 2  | 7,5 | BC | Physics of the Cell
+MBLS-310   | 3  | 7,5 | AD | Pharmaceutics & Pharmacology
+B-B1GENO20 | 1  | 7,5 | AD | Genomica
+B-B3BCG20  | 3  | 7,5 | AD | Genome Bioinformatics
+B-B3FOFO16 | 3  | 7,5 | AD | Food forward: innovations that will feed the world
+B-B3MECO15 | 3  | 7,5 | BC | Microbiële ecologie
+SK-B2QC2   | 2  | 7,5 | AD | Quantum Chemistry 2: Theory and DFT simulations
+FA-BA319   | 3  | 7,5 | BC | Bioanalyse
+FA-CPS337  | H3 | 15  | ABCD| Bio-analysis
+FA-CPS311P/T | H3 | 7,5 | AD/BC | Organic chemistry practical / theoretical part
+FA-CPS336P/T | H3 | 7,5 | BC/AD | Psychoneuropharmacology practical / theoretical part
+GEO1-2103  | 1  | 7,5 | D  | Inleiding Duurzame Ontwikkeling
+GEO3-3021  | 3  | 7,5 | C  | European Integration
+ECB1SO     | 1  | 7,5 | AD | Strategy and Organisation
+ECB2EPS    | 2  | 7,5 | D  | Economics of the Public Sector
+
+── PHILOSOPHY & RELIGION ────────────────────────────────────────────────────
+FI2V19008  | 2  | 7,5 | A  | Antieke wijsbegeerte: een inleiding
+FI2V19002  | 2  | 7,5 | D  | Geschiedenis van de filosofie III: van Kant tot de 20e eeuw
+FI2V19003  | 2  | 7,5 | B  | Kennis en wetenschap
+FI2V21002  | 2  | 7,5 | D  | Het Schone: kunst en het kwaad (Esthetica)
+FI3V24002  | 3  | 7,5 | D  | Kennis en werkelijkheid
+FI3V19005  | 3  | 7,5 | C  | Hedendaagse politieke filosofie: globalisering en rechtvaardigheid
+FI3V19015  | 3  | 7,5 | B  | Ethical and Political Implications of Human Nature
+FI3V19017  | 3  | 7,5 | A  | Bioethics
+FI3V19019  | 3  | 7,5 | C  | Ethics of Technology
+FI3V19021  | 3  | 7,5 | C  | PPE in Practice
+RE3V19002  | 3  | 7,5 | B  | Omstreden religieuze teksten. Bijbel en Koran
+IA2V15003  | 2  | 7,5 | C  | Arabisch 4
+IA3V21002  | 3  | 7,5 | A  | Iran and the Modern Middle East
+IA3V25002  | 3  | 7,5 | D  | Islamic Mysticism
+FRRMV25001 | M  | 5   | D  | Topics in Continental Philosophy
+FRRMV19002 | M  | 10  | BD | PHI- Core Seminar 2
+FRRMV26401 | M  | 5   | A  | Image Wars and Symbolic Destruction
+AEMV17002  | M  | 5   | -  | Tutorial II (Applied Ethics)
+AEMV19001  | M  | 5-10| -  | Literatuurmodule MA (Applied Ethics)
+
+── HISTORY, ANCIENT / MEDIEVAL / RENAISSANCE, ART HISTORY ───────────────────
+GE1V21003  | 1  | 7,5 | ACD| Eigentijdse Geschiedenis
+GE1V21004  | 1  | 7,5 | ACD| Contemporary History
+GE2V14012  | 2  | 7,5 | AC | Classical Mythology
+GE2V19001  | 2  | 7,5 | ABC| Grote vragen, big data
+GE2V19002  | 2  | 7,5 | BCD| Big Questions, Big Data
+GE2V19004  | 2  | 7,5 | AD | Cultuurgeschiedenis van de middeleeuwen
+GE2V20002  | 2  | 7,5 | AD | International Governance
+GE2V21003  | 2  | 7,5 | BD | Radicale verlossing. Wat geloven terroristen?
+GE3V19003  | 3  | 7,5 | C  | Middeleeuwse boeken en documenten: ontcijferen, analyseren en interpreteren
+GE3V25004  | 3  | 7,5 | AD | Getuigen en monumenten van religieus conflict, 1400-1800
+GE3V14047  | 3  | 7,5 | AD | Material Culture of the Middle Ages
+GE3V17051  | 3  | 7,5 | AD | Animals in the Middle Ages: Reality and Imagination
+GE3V15006  | 3  | 7,5 | AD | Asia and the West: Southeast Asia in Colonial and Postcolonial Context
+GE3V13015  | 3  | 7,5 | AD | Politics of Images
+GE3V18008  | 3  | 7,5 | AD | Politics of Reconstruction and Intervention
+GE3V26003  | 3  | 7,5 | AD | Racism and Colonialism: Entangled histories and resistances
+GE3V17049  | 3  | 7,5 | AD | The Cultural Cold War
+GE3V21015–21027 | 3 | 7,5 | BC | Onderzoeksseminar B. (Fundamenten van Europa / Politieke strijd / Macht van cultuur /
+                                    Maatschappelijke uitdagingen / Europa in de wereld / Globalisering / Conflict)
+KU2V21001  | 2  | 7,5 | ACD| Kunst en architectuur: 1800 - Nu
+KU2V22001  | 2  | 7,5 | ACD| Het veelzijdige object. Interdisciplinair onderzoek in kunstgeschiedenis
+KU2V25006  | 2  | 7,5 | A  | Moderne meesterwerken: (de)constructie van de erfgoedcanon
+KU3V18004  | 3  | 7,5 | B  | Onderzoekswerkgroep kunst en architectuur tot 1850
+KU3V18008  | 3  | 7,5 | B  | Onderzoekswerkgroep moderne kunst en architectuur
+KU3V19002  | 3  | 7,5 | B  | Audiences for Art, Photography & Film
+HHP3V14001 | H3 | 15  | CE | Honours Research Seminar
+GKRMV23001 | M  | 5   | BC | Latin: Medieval Universal Language
+GKRMV26005 | M  | 5   | BC | Research Design
+GKRMV26006 | M  | 5   | C  | Sources in Context: Culture and Communication
+GKRMV26007 | M  | 5   | C  | Insiders and Outsiders
+GKRMV24006 | M  | 5   | C  | Research Design: Crafting Original Projects
+GKRMV25001/25002 | M | 5 | - | Reading and Interpreting Sources I / II
+GKRMV25003/25004 | M | 5 | - | Language Elective I / II
+GKRMV17025/16031/19013 | M | 5-15 | - | Master-Apprentice Electives I–III
+GKRMV25009 | M  | 5   | -  | Research Tutorial Art History and Heritage
+GKRMV24010 | M  | 5   | -  | Research Tutorial Digital, Material and Technical Art History
+GKRMV24011 | M  | 5   | -  | Research Tutorial Global and Transcultural Art Practices
+GKRMV16005/16006 | M | 5 | - | Research School OGK I / II
+
+── LANGUAGES, LITERATURE, LINGUISTICS ───────────────────────────────────────
+TL3V25002  | 3  | 7,5 | BC | Latin: Medieval Universal Language
+TL2V19003  | 2  | 7,5 | C  | Mythos & Logos: Antieke Mythen in de Europese Literatuur
+TL2V14001  | 2  | 7,5 | CD | Retorica. De kunst van het overtuigen van Perikles tot Obama
+FR2V23002  | 2  | 7,5 | -  | Livres, littératures et sociétés prémodernes
+FR2V26001  | 2  | 7,5 | A  | Théories linguistiques
+FR2V26002  | 2  | 7,5 | C  | Littérature française
+FR3V14104  | 3  | 7,5 | B  | Langues, cultures et communication
+FR3V24203  | 3  | 7,5 | D  | Sémantique et Pragmatique A: Temps et aspect en FLE
+NE2V23002  | 2  | 7,5 | C  | De Nederlandse taal: systeem en variatie
+NE2V23003  | 2  | 7,5 | AD | Nederlandstalige teksten en culturen 1150-1550
+NE3V24104  | 3  | 7,5 | C  | Schrijfstijl als keuze
+NE3V24204  | 3  | 7,5 | B  | Literatuur en klimaat
+DU2V13003  | 2  | 7,5 | -  | Literatur vor 1800: Vom Mittelalter bis zur Goethezeit
+DU2V26001  | 2  | 7,5 | C  | Deutschsprachige Literatur im Wandel der Zeit
+DU2V26002  | 2  | 7,5 | AC | Deutsch als europäische Sprache
+DU3V14002  | 3  | 7,5 | -  | Sprache & Kultur 4: Kulturtheorien
+IT1V17002  | 1  | 7,5 | AD | Italië: geschiedenis en moderniteit
+IT2V17002  | 2  | 7,5 | -  | Fondamenti di linguistica italiana
+IT2V26001  | 2  | 7,5 | C  | Lingue, letterature e identità
+IT3V19002  | 3  | 7,5 | B  | Migrazioni al plurale
+TL1V19004  | 1  | 7,5 | AB | Español 2
+SP2V17003  | 2  | 7,5 | C  | Español 4
+SP2V26002  | 2  | 7,5 | A  | Sociolingüística: España y América Latina
+KE2V13002  | 2  | 7,5 | A  | Middle Welsh: Language and Culture 2
+EN3V23001  | 3  | 7,5 | C  | Brave New Worlds: Literature in English 1850-1950
+EN3V14304  | 3  | 7,5 | D  | Creative Writing
+EN3V24005  | 3  | 7,5 | C  | The Psychology of Second Language Acquisition
+EN3V24007  | 3  | 7,5 | BC | Anxiety and Addiction in Contemporary Fiction
+EN3V26003  | 3  | 7,5 | B  | World Englishes
+TL3V23001  | 3  | 7,5 | AD | Historical Linguistics and Language Change in the British Isles
+TL3V23002  | 3  | 7,5 | C  | Meertalig onderwijs in Nederland
+TL3V26003  | 3  | 7,5 | BD | Language Acquisition and Language Structure
+LI2V21002  | 2  | 7,5 | C  | Literary History 4: 1914 - Now
+LI3V14204  | 3  | 7,5 | BD | Literature and Dissent
+LI3V23001  | 3  | 7,5 | BD | Critical Ecologies
+LI3V23002  | 3  | 7,5 | AD | Current Debates in Literary Studies
+TW2V13003  | 2  | 7,5 | C  | Phonetics: the Study of Speech
+TW2V19001  | 2  | 7,5 | AD | Language Development
+TW3V14102  | 3  | 7,5 | B  | Variatie en verandering in taal
+TL1V18002  | 1  | 7,5 | AC | Academic Writing
+TL2V19002  | 2  | 7,5 | AD | Communicatie in sociale media
+CI2V17001  | 2  | 7,5 | AB | Media en Maatschappij
+CI3V14304  | 3  | 7,5 | BD | Communicatie, organisaties, crisis
+CI3V14404  | 3  | 7,5 | BD | Digitale identiteit
+TLRMV25201 | M  | 5   | A  | Research Lab: Tools, Methods, Design
+TLRMV26201 | M  | 5   | C  | Reading Beyond the Human: Literature, Theory, Aesthetics
+TLRMV16305 | M  | 5   | A  | Nederland semiotisch gelezen
+TLRMV24103 | M  | 5   | B  | Topics in Language and Artificial Intelligence
+TLRMV24105 | M  | 5   | C  | Topics in Language Acquisition
+TLRMV24106 | M  | 5   | C  | Topics in Psycholinguistics
+TLEMV22009 | M  | 5   | C  | Exploring Approaches to Teaching Literary Texts
+TLEMV21011 | M  | 5   | B  | Literatuuronderwijs en digitalisering
+
+── LIBERAL ARTS, MEDIA, SOCIAL SCIENCE, LAW ─────────────────────────────────
+TC3V14001  | 3  | 7,5 | C  | Theorie en praktijk van geesteswetenschappen
+LA2V17001  | 2  | 7,5 | C  | Multidisciplinair project
+TC2V15003  | 2  | 7,5 | AD | Basiscursus Media Onderzoek
+PC2V26004  | 2  | 7,5 | D  | Complottheorieën: van Armageddon tot QAnon
+PC2V26005  | 2  | 7,5 | C  | Antisemitisme en islamofobie
+ME2V15003  | 2  | 7,5 | AD | Inleiding televisiewetenschap (NL)
+ME2V15004  | 2  | 7,5 | BC | Inleiding theater & dans (NL)
+MU2V25004  | 2  | 7,5 | BC | Muziek van 1900 tot heden
+200300837  | 1  | 7,5 | C  | Beleid en Politiek
+201100001  | 2  | 7,5 | D  | Pedagogische praktijkontwikkeling, onderzoek en beleid
+201100013  | 2  | 7,5 | D  | Cultural Anthropology 4: globalization and sociocultural complexity
+201700026  | 2  | 7,5 | BC | International perspectives on Education
+201800003  | 2  | 7,5 | B  | Youth and sexuality
+201900015  | 3  | 7,5 | D  | The multicultural society
+201900020  | 3  | 7,5 | A  | Solidarity and social justice in contemporary societies
+RGBUSBR003 | 2  | 7,5 | ABCD| Perspectieven op recht
+
+── THESES, INTERNSHIPS, ADMIN ───────────────────────────────────────────────
+FI3V19053, GE3V23001/23002, KU3V18010, GKMV16009, GKMV26004, GKRMV17024, GWRMV16001,
+FR3V14001, NE3V19006, KE3V14003, LA3V11003, TL3V26001, TLMV19101/19107/26101, TLMV25218
