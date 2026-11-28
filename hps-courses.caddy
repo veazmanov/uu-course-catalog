@@ -3,8 +3,8 @@ hps-courses.vjbe.net {
 	root * /var/www/vjbe.net/html/hps-courses
 	encode gzip
 
-	# Parser code, raw harvests and this snippet stay private
-	@private path /lib/* /data/* /*.caddy
+	# Code, raw harvests and this snippet stay private; only index.php is a page
+	@private path /lib/* /data/* /harvest/* /build.php /*.caddy /*.md
 	respond @private 404
 
 	php_fastcgi unix//run/php/php8.5-fpm.sock
